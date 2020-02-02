@@ -30,3 +30,9 @@ Compile with:
 Run with F5 in Visual Studio Code
 
 
+Set THe compilers!
+Open the ASMFun page and go to settings.
+set the ACME folder in the settings where you build the acme compiler.
+    ....../acme-master/src/acme
+
+
